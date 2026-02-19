@@ -1,0 +1,23 @@
+h1{
+  text-align: center;
+}
+
+div{
+  margin-top: 50px;
+}
+
+.about,a{
+  background-color: white;
+  color:black;
+  display: inline-block;
+  text-align: center;
+  width:100px;
+  height: 20px;
+}
+
+.new{
+  color:white;
+  background: none;
+}
+
+

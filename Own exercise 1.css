@@ -1,0 +1,72 @@
+h1{
+  color:yellow;
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+
+}
+
+.first{
+  background-color: whitesmoke;
+  display: inline-block;
+  width: 110px;
+  text-align: center;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.first:hover{
+  background-color: black;
+  color:white;
+}
+
+h4{
+  text-align: left;
+  margin-top: 5px;
+}
+
+.para1{
+  text-align: left;
+  margin: 0px;
+  font-size: 12px;
+}
+
+
+}
+
+.para2:hover{
+  color:white;
+}
+
+.second,ul,li,a{
+  display: inline-block;
+  text-align: center;
+}
+
+.second{
+  padding-right: 40px;
+  margin-top:5px;
+}
+
+.seca{
+  background-color: white;
+  color: blueviolet;
+  padding: 5px;
+  border-radius: 5px;
+  margin:5px;
+}
+
+button:hover{
+  background-color: black;
+  color:white;
+}
+
+.para2{
+  text-align: center;
+}
+
+
+
+
